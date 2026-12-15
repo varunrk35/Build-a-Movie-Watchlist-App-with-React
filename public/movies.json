@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Vikram",
+    "genre": "Action",
+    "year": 2022,
+    "rating": 8.3,
+    "poster": "/posters/vikram.jpg",
+    "posterAlt": "Original artwork of a rain-soaked Chennai street at night"
+  },
+  {
+    "id": 2,
+    "title": "Kaithi",
+    "genre": "Action",
+    "year": 2019,
+    "rating": 8.4,
+    "poster": "/posters/kaithi.jpg",
+    "posterAlt": "Original artwork of a truck on a winding road under a moonlit sky"
+  },
+  {
+    "id": 3,
+    "title": "Jailer",
+    "genre": "Comedy",
+    "year": 2023,
+    "rating": 7.1,
+    "poster": "/posters/jailer.jpg",
+    "posterAlt": "Original artwork of a warm sunset behind abstract prison bars"
+  },
+  {
+    "id": 4,
+    "title": "96",
+    "genre": "Romance",
+    "year": 2018,
+    "rating": 8.5,
+    "poster": "/posters/96.jpg",
+    "posterAlt": "Original artwork of a quiet shore at a nostalgic pink sunset"
+  },
+  {
+    "id": 5,
+    "title": "Soorarai Pottru",
+    "genre": "Drama",
+    "year": 2020,
+    "rating": 8.7,
+    "poster": "/posters/soorarai-pottru.jpg",
+    "posterAlt": "Original artwork of a small plane rising into a golden sunrise"
+  },
+  {
+    "id": 6,
+    "title": "Jai Bhim",
+    "genre": "Drama",
+    "year": 2021,
+    "rating": 8.8,
+    "poster": "/posters/jai-bhim.jpg",
+    "posterAlt": "Original artwork of balanced scales of justice in a blue-lit hall"
+  },
+  {
+    "id": 7,
+    "title": "Ponniyin Selvan: I",
+    "genre": "Historical",
+    "year": 2022,
+    "rating": 7.6,
+    "poster": "/posters/ponniyin-selva.jpg",
+    "posterAlt": "Original artwork of an ancient South Indian temple beneath a full moon"
+  },
+  {
+    "id": 8,
+    "title": "Enthiran",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 7.1,
+    "poster": "/posters/enthiran.jpg",
+    "posterAlt": "Original artwork of a geometric robot face made of glowing circuits"
+  },
+  {
+    "id": 9,
+    "title": "Anbe Sivam",
+    "genre": "Comedy",
+    "year": 2003,
+    "rating": 8.6,
+    "poster": "/posters/anbe-sivam.jpg",
+    "posterAlt": "Original artwork of two travelers walking along a winding country road"
+  },
+  {
+    "id": 10,
+    "title": "Maanagaram",
+    "genre": "Thriller",
+    "year": 2017,
+    "rating": 8.1,
+    "poster": "/posters/maanagaram.jpg",
+    "posterAlt": "Original artwork of a busy Chennai street illuminated by neon at night"
+  },
+  {
+    "id": 11,
+    "title": "Vinnaithaandi Varuvaayaa",
+    "genre": "Romance",
+    "year": 2010,
+    "rating": 7.7,
+    "poster": "/posters/vinnaithaandi-varuvaayaa.jpg",
+    "posterAlt": "Original artwork of a rain-speckled window and a red flower"
+  },
+  {
+    "id": 12,
+    "title": "Leo",
+    "genre": "Thriller",
+    "year": 2023,
+    "rating": 7.2,
+    "poster": "/posters/leo.jpg",
+    "posterAlt": "Original artwork of snowy mountains and a distant lone cabin"
+  }
+]
